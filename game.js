@@ -75,7 +75,7 @@ botaoTema.addEventListener("click", () => {
   aplicarTema(!estaClaro);
 });
 
-// Atualiza o placar no topo da tela
+// Atualiza o placar no topo da telafgg
 function atualizarPainelSuperior() {
   const numeroExibido = Math.min(rodadaAtual + 1, trechosDaCorrida.length);
   textoRodada.textContent = `${numeroExibido} / ${trechosDaCorrida.length}`;
